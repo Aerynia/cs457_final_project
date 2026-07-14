@@ -1,0 +1,4 @@
+
+0(299) : error C0000: syntax error, unexpected '/' at token "/"
+0(306) : error C1503: undefined variable "wavyNormal"
+

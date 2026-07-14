@@ -1,0 +1,9 @@
+*.tex
+*.bin
+*.o
+*.a
+*.so
+*.dll
+*.exe
+.DS_Store
+node_modules/
